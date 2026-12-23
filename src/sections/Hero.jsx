@@ -84,7 +84,7 @@ export default function Hero() {
                             <span className='text-sm text-muted-foreground'>Follow:</span>
                             {[
                                 { icon: FaGithub, href: "https://github.com/bhanu917" },
-                                { icon: FaLinkedin, href: "#" },
+                                { icon: FaLinkedin, href: "https://www.linkedin.com/in/bhanuprakash-u/" },
                             ].map((social, idx) => (
                                 <a
                                     key={idx}
