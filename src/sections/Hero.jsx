@@ -75,7 +75,10 @@ export default function Hero() {
                             </Button>
                             <AnimatedBorderButton>
                                 <Download className="w-5 h-5" />
-                                Download CV
+                                <a
+      href="/Bhanuprakash_U_Resume.pdf"
+      download="Bhanuprakash_U_Resume.pdf"
+      className="btn">         Download Resume   </a>
                             </AnimatedBorderButton>
                         </div>
 
