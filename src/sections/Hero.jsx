@@ -71,7 +71,7 @@ export default function Hero() {
 
                         {/* {cta} */}
                         <div className='flex flex-wrap gap-4 animate-fade-in animation-delay-300'>
-                            <Button size="lg"><a href="#contact">contact Me</a> <ArrowRight className='w-5 h-5' />
+                            <Button size="lg"><a href="#contact">contact Me <ArrowRight className='w-5 h-5' /></a>
                             </Button>
                             <AnimatedBorderButton>
                                 <Download className="w-5 h-5" />
