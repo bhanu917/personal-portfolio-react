@@ -2,6 +2,9 @@ import Button from '@/components/Button';
 import { AnimatedBorderButton } from '@/components/AnimatedBorderButton'
 import { ArrowRight, ChevronDown, Download } from "lucide-react";
 import { FaGithub, FaLinkedin, } from "react-icons/fa";
+import resume from "../assets/Bhanuprakash_U_Resume.pdf";
+
+
 
 const skills = [
     "React", "JavaScript", "Mysql", "Vercel", "Github Actions",
@@ -76,7 +79,7 @@ export default function Hero() {
                             <AnimatedBorderButton>
                                 <Download className="w-5 h-5" />
                                 <a
-      href="../assets/Bhanuprakash_U_Resume.pdf"
+      href={resume}
       download="Bhanuprakash_U_Resume.pdf"
       className="btn">         Download Resume   </a>
                             </AnimatedBorderButton>
